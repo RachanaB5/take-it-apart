@@ -2,7 +2,7 @@
 
 Scan an everyday thing. Watch its mechanism work in 3D. Then ask **what if** and see what physics says.
 
-![The home page, with today's machine and a slider you can move](docs/1-home.jpg)
+![The home page, with today's machine and a slider you can move](docs/0-cover.jpg)
 
 **Live app:** https://take-it-apart.vercel.app
 

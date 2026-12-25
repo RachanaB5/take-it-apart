@@ -5,7 +5,9 @@ import { decidePhoto, decideAsk } from './decide.js';
 const base = new URL('/', self.location.origin).href;
 env.allowRemoteModels = false; env.allowLocalModels = true; env.localModelPath = `${base}models/`;
 env.backends.onnx.wasm.wasmPaths = `${base}ort/`; env.backends.onnx.wasm.numThreads = self.crossOriginIsolated ? Math.min(4, navigator.hardwareConcurrency || 1) : 1;
-const progress = (what) => (e) => { if (e.status === 'progress' && /onnx/.test(e.file)) self.postMessage({ type: 'progress', what, p: e.progress }); };
+// Hosts that compress files leave out their size, so the percentage is worked out from the sizes we already know.
+const bytes = { see: 63642858, ask: 22972370 };
+const progress = (what) => (e) => { if (e.status === 'progress' && /onnx/.test(e.file)) self.postMessage({ type: 'progress', what, p: Math.min(100, (e.loaded / bytes[what]) * 100) }); };
 
 const MEAN = [0.48145466, 0.4578275, 0.40821073], STD = [0.26862954, 0.26130258, 0.27577711], SIDE = 224;
 function toTensor(rgba) {
