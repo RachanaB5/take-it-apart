@@ -2,9 +2,11 @@
 
 Scan an everyday thing. Watch its mechanism work in 3D. Then ask **what if** and see what physics says.
 
-![The home page, with today's machine and a slider you can move](docs/0-cover.jpg)
+![A pressure cooker with its vent blocked. What if you block the vent? Ask it. Physics answers.](docs/0-cover.jpg)
 
 **Live app:** https://take-it-apart.vercel.app
+
+**Demo video (2 min 24 s):** https://youtu.be/aCg9a9-hvGo
 
 Made for [Slay Hacks](https://slayy-hacks.devpost.com/), December 2026.
 
