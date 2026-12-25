@@ -1,0 +1,778 @@
+[
+ {
+  "title": "Bicycles parked at bicycle rack in front of building and shops.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bicycles_parked_at_bicycle_rack_in_front_of_building_and_shops.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "bike",
+  "sure": 0.92,
+  "is": "bike"
+ },
+ {
+  "title": "Parked bicycle in the streets of Amsterdam in spring of 2013.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Parked_bicycle_in_the_streets_of_Amsterdam_in_spring_of_2013.jpg",
+  "license": "CC BY-SA 3.0",
+  "said": "bike",
+  "sure": 0.84,
+  "is": "bike"
+ },
+ {
+  "title": "Port Street Parked Bikes, New Orleans 2012.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Port_Street_Parked_Bikes,_New_Orleans_2012.jpg",
+  "license": "CC BY 2.0",
+  "said": "bike",
+  "sure": 0.97,
+  "is": "bike"
+ },
+ {
+  "title": "Bicycle crankset Shimano 105 R7000 (chainring 50-34, length 172.5mm, 11 speed).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bicycle_crankset_Shimano_105_R7000_(chainring_50-34,_length_172.5mm,_11_speed).jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "bike",
+  "sure": 0.98,
+  "is": "bike"
+ },
+ {
+  "title": "Crankset with 4 chainrings.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Crankset_with_4_chainrings.jpg",
+  "license": "CC BY-SA 3.0",
+  "said": "bike",
+  "sure": 0.96,
+  "is": "bike"
+ },
+ {
+  "title": "Rotor 2INpower DM Road Crankset 03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rotor_2INpower_DM_Road_Crankset_03.jpg",
+  "license": "CC BY 2.0",
+  "said": "bike",
+  "sure": 0.94,
+  "is": "bike"
+ },
+ {
+  "title": "Rotor 2INpower DM Road Crankset 09.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rotor_2INpower_DM_Road_Crankset_09.jpg",
+  "license": "CC BY 2.0",
+  "said": "bike",
+  "sure": 0.93,
+  "is": "bike"
+ },
+ {
+  "title": "Sg dura.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sg_dura.jpg",
+  "license": "Public domain",
+  "said": "bike",
+  "sure": 0.93,
+  "is": "bike"
+ },
+ {
+  "title": "Bici zeus platos.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bici_zeus_platos.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "bike",
+  "sure": 0.98,
+  "is": "bike"
+ },
+ {
+  "title": "Campagnolo Centaur cassette - side view.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Campagnolo_Centaur_cassette_-_side_view.jpg",
+  "license": "CC BY-SA 3.0",
+  "said": "bike",
+  "sure": 0.7,
+  "is": "bike"
+ },
+ {
+  "title": "Cassetteandfreehub.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cassetteandfreehub.jpg",
+  "license": "Public domain",
+  "said": "bike",
+  "sure": 0.98,
+  "is": "bike"
+ },
+ {
+  "title": "Ritzelpaket 01 KMJ.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ritzelpaket_01_KMJ.jpg",
+  "license": "CC BY-SA 3.0",
+  "said": "bike",
+  "sure": 0.93,
+  "is": "bike"
+ },
+ {
+  "title": "Shimano CS-HG51 casette 20130310 02.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Shimano_CS-HG51_casette_20130310_02.JPG",
+  "license": "CC BY-SA 3.0",
+  "said": "bike",
+  "sure": 0.95,
+  "is": "bike"
+ },
+ {
+  "title": "Shimano Tourney installed.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shimano_Tourney_installed.jpg",
+  "license": "Public domain",
+  "said": "bike",
+  "sure": 0.78,
+  "is": "bike"
+ },
+ {
+  "title": "Love padlocks Paris pont archevêché.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Love_padlocks_Paris_pont_archev%C3%AAch%C3%A9.jpg",
+  "license": "CC0",
+  "said": "lock",
+  "sure": 0.94,
+  "is": "lock"
+ },
+ {
+  "title": "Mid 20th century warded padlock by AB Hilloverken Vaernamo Sweden.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mid_20th_century_warded_padlock_by_AB_Hilloverken_Vaernamo_Sweden.jpg",
+  "license": "CC BY 4.0",
+  "said": "lock",
+  "sure": 0.97,
+  "is": "lock"
+ },
+ {
+  "title": "Padlock klódka ubt.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Padlock_kl%C3%B3dka_ubt.JPG",
+  "license": "CC BY-SA 3.0",
+  "said": "lock",
+  "sure": 0.95,
+  "is": "lock"
+ },
+ {
+  "title": "Solex 99 30 padlock with keys (DSCF2659).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg",
+  "license": "CC BY 4.0",
+  "said": "lock",
+  "sure": 0.95,
+  "is": "lock"
+ },
+ {
+  "title": "Vintage DRP Germany steel padlock likely produced before 1945.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vintage_DRP_Germany_steel_padlock_likely_produced_before_1945.jpg",
+  "license": "CC BY 4.0",
+  "said": "lock",
+  "sure": 0.99,
+  "is": "lock"
+ },
+ {
+  "title": "Mortise lock cylinder.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Mortise_lock_cylinder.JPG",
+  "license": "CC BY-SA 3.0",
+  "said": "lock",
+  "sure": 0.88,
+  "is": "lock"
+ },
+ {
+  "title": "Unbranded Pin Tumbler Euro cylinder (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Unbranded_Pin_Tumbler_Euro_cylinder_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "lock",
+  "sure": 0.92,
+  "is": "lock"
+ },
+ {
+  "title": "Ballpoint-pen-parts.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ballpoint-pen-parts.jpg",
+  "license": "CC BY-SA 2.5",
+  "said": "pen",
+  "sure": 0.84,
+  "is": "pen"
+ },
+ {
+  "title": "Ballpoint Pen DS.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ballpoint_Pen_DS.jpg",
+  "license": "CC BY-SA 3.0",
+  "said": "asked: pen",
+  "sure": 0.49,
+  "is": "pen"
+ },
+ {
+  "title": "Chatham Marines Cadet Unit red ballpoint pen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chatham_Marines_Cadet_Unit_red_ballpoint_pen.jpg",
+  "license": "CC BY 4.0",
+  "said": "asked: pen",
+  "sure": 0.56,
+  "is": "pen"
+ },
+ {
+  "title": "Friends of Medway Hospitals promotional ballpoint pen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Friends_of_Medway_Hospitals_promotional_ballpoint_pen.jpg",
+  "license": "CC BY 4.0",
+  "said": "asked: pen",
+  "sure": 0.38,
+  "is": "pen"
+ },
+ {
+  "title": "Jinhao 182 twist action ballpoint pen disassembled.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jinhao_182_twist_action_ballpoint_pen_disassembled.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "asked: pen",
+  "sure": 0.59,
+  "is": "pen"
+ },
+ {
+  "title": "Tesco Restaurant Chatham promotional ballpoint pen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tesco_Restaurant_Chatham_promotional_ballpoint_pen.jpg",
+  "license": "CC BY 4.0",
+  "said": "did not know",
+  "sure": 0.31,
+  "is": "pen"
+ },
+ {
+  "title": "KugelschreiberTN.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:KugelschreiberTN.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "pen",
+  "sure": 0.76,
+  "is": "pen"
+ },
+ {
+  "title": "Monami 153 ball pen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Monami_153_ball_pen.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "pen",
+  "sure": 0.7,
+  "is": "pen"
+ },
+ {
+  "title": "WMDE-Give-Aways Kugelschreiber mit Wikipedia-Logo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:WMDE-Give-Aways_Kugelschreiber_mit_Wikipedia-Logo.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "did not know",
+  "sure": 0.35,
+  "is": "pen"
+ },
+ {
+  "title": "Clock, longcase (AM 2375-4).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Clock,_longcase_(AM_2375-4).jpg",
+  "license": "CC BY 4.0",
+  "said": "clock",
+  "sure": 0.99,
+  "is": "clock"
+ },
+ {
+  "title": "Mercury pendulum clock, Williamson Art Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mercury_pendulum_clock,_Williamson_Art_Gallery.jpg",
+  "license": "CC BY 3.0",
+  "said": "clock",
+  "sure": 0.99,
+  "is": "clock"
+ },
+ {
+  "title": "Precision Pendulum Clock.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Precision_Pendulum_Clock.jpg",
+  "license": "CC BY-SA 3.0",
+  "said": "clock",
+  "sure": 1.0,
+  "is": "clock"
+ },
+ {
+  "title": "Coffee mug (90973).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Coffee_mug_(90973).jpg",
+  "license": "CC BY-SA 3.0",
+  "said": "did not know",
+  "sure": 0.0,
+  "is": "other"
+ },
+ {
+  "title": "Coffee mugs.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Coffee_mugs.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "did not know",
+  "sure": 0.0,
+  "is": "other"
+ },
+ {
+  "title": "Brooks Ghost 14 GTX.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Brooks_Ghost_14_GTX.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "did not know",
+  "sure": 0.03,
+  "is": "other"
+ },
+ {
+  "title": "OutDoor 2018, Friedrichshafen (1X7A0304).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:OutDoor_2018,_Friedrichshafen_(1X7A0304).jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "did not know",
+  "sure": 0.1,
+  "is": "other"
+ },
+ {
+  "title": "EB1911 Furniture Fig. 3.—Arm-chair, solid seat, cane back; about 1660.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:EB1911_Furniture_Fig._3.%E2%80%94Arm-chair,_solid_seat,_cane_back;_about_1660.jpg",
+  "license": "Public domain",
+  "said": "did not know",
+  "sure": 0.03,
+  "is": "other"
+ },
+ {
+  "title": "Santorin (GR), Fira -- 2017 -- 2598.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Santorin_(GR),_Fira_--_2017_--_2598.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "did not know",
+  "sure": 0.11,
+  "is": "other"
+ },
+ {
+  "title": "Wooden table and chairs over the Mekong at sunrise in Don Det Si Phan Don Laos.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wooden_table_and_chairs_over_the_Mekong_at_sunrise_in_Don_Det_Si_Phan_Don_Laos.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "did not know",
+  "sure": 0.04,
+  "is": "other"
+ },
+ {
+  "title": "Computer mouse laptop and phone on a desk.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Computer_mouse_laptop_and_phone_on_a_desk.jpg",
+  "license": "CC BY-SA 2.0",
+  "said": "did not know",
+  "sure": 0.03,
+  "is": "other"
+ },
+ {
+  "title": "Laptop on a neat desk (Unsplash).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Laptop_on_a_neat_desk_(Unsplash).jpg",
+  "license": "CC0",
+  "said": "did not know",
+  "sure": 0.04,
+  "is": "other"
+ },
+ {
+  "title": "\"Man with Dog\", 1923 self-portrait by Otis Oldfield.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%22Man_with_Dog%22,_1923_self-portrait_by_Otis_Oldfield.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "did not know",
+  "sure": 0.03,
+  "is": "other"
+ },
+ {
+  "title": "Human–canine friendship - girl hugging her dog tightly at golden hour in Laos.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Human%E2%80%93canine_friendship_-_girl_hugging_her_dog_tightly_at_golden_hour_in_Laos.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "did not know",
+  "sure": 0.02,
+  "is": "other"
+ },
+ {
+  "title": "Portrait of an extraordinary musical dog by Philip Reinagle 1805.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_an_extraordinary_musical_dog_by_Philip_Reinagle_1805.jpg",
+  "license": "Public domain",
+  "said": "did not know",
+  "sure": 0.02,
+  "is": "other"
+ },
+ {
+  "title": "Ceiling fan with lamp.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ceiling_fan_with_lamp.jpg",
+  "license": "CC BY-SA 3.0",
+  "said": "did not know",
+  "sure": 0.0,
+  "is": "other"
+ },
+ {
+  "title": "Light & Air - Ceiling fan with light, Mid-City New Orleans.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Light_%26_Air_-_Ceiling_fan_with_light,_Mid-City_New_Orleans.jpg",
+  "license": "CC BY 2.0",
+  "said": "did not know",
+  "sure": 0.01,
+  "is": "other"
+ },
+ {
+  "title": "Hand and power stone bracelets.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hand_and_power_stone_bracelets.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "did not know",
+  "sure": 0.04,
+  "is": "other"
+ },
+ {
+  "title": "Polydactyly 01 Lhand AP.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Polydactyly_01_Lhand_AP.jpg",
+  "license": "CC BY-SA 3.0",
+  "said": "did not know",
+  "sure": 0.01,
+  "is": "other"
+ },
+ {
+  "title": "Sole of foot of an infant held between the middle finger and the ring finger of an adult hand for size comparison.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sole_of_foot_of_an_infant_held_between_the_middle_finger_and_the_ring_finger_of_an_adult_hand_for_size_comparison.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "did not know",
+  "sure": 0.02,
+  "is": "other"
+ },
+ {
+  "title": "Junghans Funkuhr um 2005 (2022-01-30 Sp).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Junghans_Funkuhr_um_2005_(2022-01-30_Sp).JPG",
+  "license": "CC BY-SA 2.0 de",
+  "said": "asked: clock",
+  "sure": 0.36,
+  "is": "other"
+ },
+ {
+  "title": "Self-winding wristwatch (transparent backside).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Self-winding_wristwatch_(transparent_backside).jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "did not know",
+  "sure": 0.13,
+  "is": "other"
+ },
+ {
+  "title": "2017 Zszywacz biurowy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2017_Zszywacz_biurowy.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "scissors",
+  "sure": 0.68,
+  "is": "other"
+ },
+ {
+  "title": "Rapid Classic Longarm Stapler HD12 3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rapid_Classic_Longarm_Stapler_HD12_3.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "scissors",
+  "sure": 0.63,
+  "is": "other"
+ },
+ {
+  "title": "Stapler office.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stapler_office.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "did not know",
+  "sure": 0.23,
+  "is": "other"
+ },
+ {
+  "title": "Car park entrance - exit, Fleet Pond - geograph.org.uk - 1202555.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Car_park_entrance_-_exit,_Fleet_Pond_-_geograph.org.uk_-_1202555.jpg",
+  "license": "CC BY-SA 2.0",
+  "said": "did not know",
+  "sure": 0.15,
+  "is": "other"
+ },
+ {
+  "title": "Car parked by Rhayader quarry (1293659).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Car_parked_by_Rhayader_quarry_(1293659).jpg",
+  "license": "CC0",
+  "said": "did not know",
+  "sure": 0.04,
+  "is": "other"
+ },
+ {
+  "title": "2018 FIM Ice Speedway Gladiators World Championship - GP 7 Niedermaier-5563.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2018_FIM_Ice_Speedway_Gladiators_World_Championship_-_GP_7_Niedermaier-5563.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "did not know",
+  "sure": 0.2,
+  "is": "other"
+ },
+ {
+  "title": "Boy riding a motorcycle in Don Det.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Boy_riding_a_motorcycle_in_Don_Det.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "asked: bike",
+  "sure": 0.41,
+  "is": "other"
+ },
+ {
+  "title": "Speedway Extraliiga 22. 5. 2010 - Joni Keskinen erässä 4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Speedway_Extraliiga_22._5._2010_-_Joni_Keskinen_er%C3%A4ss%C3%A4_4.jpg",
+  "license": "CC BY-SA 3.0",
+  "said": "did not know",
+  "sure": 0.08,
+  "is": "other"
+ },
+ {
+  "title": "Light bulb Edison 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Light_bulb_Edison_2.jpg",
+  "license": "Public domain",
+  "said": "did not know",
+  "sure": 0.1,
+  "is": "other"
+ },
+ {
+  "title": "Ponte Vittorio Emanuele II San Pietro, Rome, Italy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ponte_Vittorio_Emanuele_II_San_Pietro,_Rome,_Italy.jpg",
+  "license": "CC BY-SA 3.0",
+  "said": "did not know",
+  "sure": 0.07,
+  "is": "other"
+ },
+ {
+  "title": "Berliners-Turn-Steel-Helmets-Into-Saucepans-142365893376.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Berliners-Turn-Steel-Helmets-Into-Saucepans-142365893376.jpg",
+  "license": "Public domain",
+  "said": "cooker",
+  "sure": 0.65,
+  "is": "other"
+ },
+ {
+  "title": "Roman bronze saucepan found in Sierosław.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Roman_bronze_saucepan_found_in_Sieros%C5%82aw.jpg",
+  "license": "CC0",
+  "said": "did not know",
+  "sure": 0.1,
+  "is": "other"
+ },
+ {
+  "title": "Steam-boiling green asparagus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Steam-boiling_green_asparagus.jpg",
+  "license": "CC0",
+  "said": "did not know",
+  "sure": 0.12,
+  "is": "other"
+ },
+ {
+  "title": "2020 Noże kuchenne Gerlach.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2020_No%C5%BCe_kuchenne_Gerlach.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "did not know",
+  "sure": 0.1,
+  "is": "other"
+ },
+ {
+  "title": "Kitchen knife made of stainless steel with sliced white cabbage.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kitchen_knife_made_of_stainless_steel_with_sliced_white_cabbage.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "did not know",
+  "sure": 0.07,
+  "is": "other"
+ },
+ {
+  "title": "Shop window with collection of toys, dolls, car models etc. in Munich, Germany (2023).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shop_window_with_collection_of_toys,_dolls,_car_models_etc._in_Munich,_Germany_(2023).jpg",
+  "license": "CC BY 4.0",
+  "said": "did not know",
+  "sure": 0.02,
+  "is": "other"
+ },
+ {
+  "title": "Toy car (AM 1996.165.95).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Toy_car_(AM_1996.165.95).jpg",
+  "license": "CC BY 4.0",
+  "said": "did not know",
+  "sure": 0.06,
+  "is": "other"
+ },
+ {
+  "title": "Autocuiseurs Musée Escoffier.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Autocuiseurs_Mus%C3%A9e_Escoffier.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "did not know",
+  "sure": 0.24,
+  "is": "cooker"
+ },
+ {
+  "title": "Coker on stove.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Coker_on_stove.JPG",
+  "license": "Public domain",
+  "said": "cooker",
+  "sure": 0.84,
+  "is": "cooker"
+ },
+ {
+  "title": "Fissler Dampfkochtopf Vitavit.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fissler_Dampfkochtopf_Vitavit.jpg",
+  "license": "CC BY-SA 3.0",
+  "said": "cooker",
+  "sure": 0.89,
+  "is": "cooker"
+ },
+ {
+  "title": "Foire de Paris 2011 - Concours Lépine - 1911 - Autocuiseur AutoThermos - 002.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Foire_de_Paris_2011_-_Concours_L%C3%A9pine_-_1911_-_Autocuiseur_AutoThermos_-_002.jpg",
+  "license": "CC BY-SA 3.0",
+  "said": "did not know",
+  "sure": 0.34,
+  "is": "cooker"
+ },
+ {
+  "title": "Kramar kelomat.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kramar_kelomat.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "said": "cooker",
+  "sure": 0.88,
+  "is": "cooker"
+ },
+ {
+  "title": "Le pot à vapeur (musée du fer, Reichshoffen) (30849633176).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Le_pot_%C3%A0_vapeur_(mus%C3%A9e_du_fer,_Reichshoffen)_(30849633176).jpg",
+  "license": "CC BY 2.0",
+  "said": "asked: cooker",
+  "sure": 0.58,
+  "is": "cooker"
+ },
+ {
+  "title": "'Fest der Handwerkskünste' Festival, Usbekische Messer, Scheren, 2026 Buda.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%27Fest_der_Handwerksk%C3%BCnste%27_Festival,_Usbekische_Messer,_Scheren,_2026_Buda.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "asked: scissors",
+  "sure": 0.43,
+  "is": "scissors"
+ },
+ {
+  "title": "07.28 總統品嘗在地小吃 (50161804992).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:07.28_%E7%B8%BD%E7%B5%B1%E5%93%81%E5%98%97%E5%9C%A8%E5%9C%B0%E5%B0%8F%E5%90%83_(50161804992).jpg",
+  "license": "CC BY 2.0",
+  "said": "asked: scissors",
+  "sure": 0.39,
+  "is": "scissors"
+ },
+ {
+  "title": "Marttelius Scissors for trimming candle wicks.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marttelius_Scissors_for_trimming_candle_wicks.jpg",
+  "license": "CC0",
+  "said": "asked: lock",
+  "sure": 0.4,
+  "is": "scissors"
+ },
+ {
+  "title": "2008 käärid.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2008_k%C3%A4%C3%A4rid.jpg",
+  "license": "CC BY-SA 3.0",
+  "said": "zip",
+  "sure": 0.76,
+  "is": "scissors"
+ },
+ {
+  "title": "2014-365-23 Tooling (12113881144).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2014-365-23_Tooling_(12113881144).jpg",
+  "license": "CC BY 2.0",
+  "said": "scissors",
+  "sure": 0.71,
+  "is": "scissors"
+ },
+ {
+  "title": "2025 -tijeras esquilar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2025_-tijeras_esquilar.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "asked: scissors",
+  "sure": 0.44,
+  "is": "scissors"
+ },
+ {
+  "title": "Cucina 011.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cucina_011.jpg",
+  "license": "CC BY-SA 3.0",
+  "said": "scissors",
+  "sure": 0.94,
+  "is": "scissors"
+ },
+ {
+  "title": "Kitchen-Scissors.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kitchen-Scissors.jpg",
+  "license": "Public domain",
+  "said": "scissors",
+  "sure": 0.83,
+  "is": "scissors"
+ },
+ {
+  "title": "20230215 Mappe5.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20230215_Mappe5.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "lock",
+  "sure": 0.61,
+  "is": "zip"
+ },
+ {
+  "title": "Badhon.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Badhon.JPG",
+  "license": "CC BY-SA 3.0",
+  "said": "did not know",
+  "sure": 0.29,
+  "is": "zip"
+ },
+ {
+  "title": "Coil plastic and metal zippers.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Coil_plastic_and_metal_zippers.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "asked: scissors",
+  "sure": 0.53,
+  "is": "zip"
+ },
+ {
+  "title": "Cremallera.001 - Primer plano.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cremallera.001_-_Primer_plano.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "zip",
+  "sure": 0.92,
+  "is": "zip"
+ },
+ {
+  "title": "Eastpak astuccio gray.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eastpak_astuccio_gray.jpg",
+  "license": "CC0",
+  "said": "did not know",
+  "sure": 0.17,
+  "is": "zip"
+ },
+ {
+  "title": "Funk-Martiniere, Standuhr.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Funk-Martiniere,_Standuhr.jpg",
+  "license": "Public domain",
+  "said": "clock",
+  "sure": 0.99,
+  "is": "clock"
+ },
+ {
+  "title": "Antique Clock in Dongguan 2013-02-09 120154.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Antique_Clock_in_Dongguan_2013-02-09_120154.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "clock",
+  "sure": 1.0,
+  "is": "clock"
+ },
+ {
+  "title": "Bundesarchiv Bild 170-255, Potsdam, Barockuhr im Stadtschloß.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_170-255,_Potsdam,_Barockuhr_im_Stadtschlo%C3%9F.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "said": "clock",
+  "sure": 0.96,
+  "is": "clock"
+ },
+ {
+  "title": "Chambre de parade de l'hotel de Chevreuse (pendule).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chambre_de_parade_de_l%27hotel_de_Chevreuse_(pendule).jpg",
+  "license": "Public domain",
+  "said": "clock",
+  "sure": 0.97,
+  "is": "clock"
+ },
+ {
+  "title": "Clock from living room of the Arthur Friedmann apartment, Vienna by Adolf Loos.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Clock_from_living_room_of_the_Arthur_Friedmann_apartment,_Vienna_by_Adolf_Loos.JPG",
+  "license": "CC0",
+  "said": "clock",
+  "sure": 1.0,
+  "is": "clock"
+ },
+ {
+  "title": "Collegium Maius w Krakowie, fot. S. Woźniak, MIK, 2015 (23) (2014-05-23 12.31.09 by mik Krakow).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Collegium_Maius_w_Krakowie,_fot._S._Wo%C5%BAniak,_MIK,_2015_(23)_(2014-05-23_12.31.09_by_mik_Krakow).jpg",
+  "license": "CC BY-SA 2.0",
+  "said": "clock",
+  "sure": 0.99,
+  "is": "clock"
+ },
+ {
+  "title": "100 wikidays pens.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:100_wikidays_pens.jpg",
+  "license": "CC BY-SA 4.0",
+  "said": "asked: pen",
+  "sure": 0.48,
+  "is": "pen"
+ },
+ {
+  "title": "2015-365-19 It is Time to Write (16323898735).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2015-365-19_It_is_Time_to_Write_(16323898735).jpg",
+  "license": "CC0",
+  "said": "asked: pen",
+  "sure": 0.39,
+  "is": "pen"
+ },
+ {
+  "title": "A simple sketch on a TWA napkin by NASA Dryden engineer Frank W \"Bill\" Burcham led to development and validation of the Propulsion-Controlled Aircraft concept (EC94-42805-1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_simple_sketch_on_a_TWA_napkin_by_NASA_Dryden_engineer_Frank_W_%22Bill%22_Burcham_led_to_development_and_validation_of_the_Propulsion-Controlled_Aircraft_concept_(EC94-42805-1).jpg",
+  "license": "Public domain",
+  "said": "asked: pen",
+  "sure": 0.44,
+  "is": "pen"
+ }
+]

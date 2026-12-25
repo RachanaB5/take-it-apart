@@ -1,0 +1,17 @@
+{
+ "photo": {
+  "n": 97,
+  "machines": 61,
+  "found": 40,
+  "asked": 11,
+  "wrong": 2,
+  "others": 36,
+  "false": 3
+ },
+ "ask": {
+  "n": 53,
+  "right": 51,
+  "off": 14,
+  "refused": 11
+ }
+}

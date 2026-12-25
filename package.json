@@ -1,0 +1,25 @@
+{
+  "name": "take-it-apart",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Scan an everyday thing, watch its mechanism work in 3D, then ask what if.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite --port 5199",
+    "build": "vite build",
+    "preview": "vite preview --port 5198",
+    "test": "node --test",
+    "check:questions": "node scripts/check-questions.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@huggingface/transformers": "^4.3.2",
+    "@phosphor-icons/core": "^2.1.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.6"
+  }
+}
