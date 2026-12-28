@@ -110,7 +110,6 @@ tests/                physics tests
 * Transformers.js, ONNX Runtime Web, three.js, Phosphor Icons and the Manrope typeface.
 * Sample and test photos from Wikimedia Commons. Each one is credited in [`src/samples.json`](src/samples.json) and [`scripts/photo-test-results.json`](scripts/photo-test-results.json).
 * Facts are linked to their sources on each machine page.
-* The idea, the choices and the direction are the author's. The code was written with the help of an AI coding assistant.
 
 ## Licence
 
